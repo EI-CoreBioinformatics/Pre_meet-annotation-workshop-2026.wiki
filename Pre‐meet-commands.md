@@ -103,3 +103,10 @@ done
 ## Check stringtie output on sample Inputs/Reads/SRR5956444 ... Mismatch = 0
 done
 ```
+
+## 5 Commands to clean up, i.e. return to only the original files.
+
+```console
+cd /home/train/Pre_meet
+rm -rf -v !("Inputs"|"Example_output"|"commands.txt")
+```
