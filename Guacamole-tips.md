@@ -1,5 +1,19 @@
 ## Steps to copy command/text **to** the Guacamole virtual machine browser
 
+### All system users
+
+For most users, copying commands from GitHub is straightforward. Use the clipboard icon on the right-hand side of a command block, as shown below:
+
+<img width="108" height="83" alt="Screenshot 2026-04-20 at 10 31 29" src="https://github.com/user-attachments/assets/484d947a-fecd-462a-a2a1-671aad683ef4" />
+
+After clicking the icon, it will change to indicate the content has been copied:
+
+<img width="143" height="98" alt="Screenshot 2026-04-20 at 10 32 00" src="https://github.com/user-attachments/assets/71e11789-8960-4419-906d-f0746bf297fc" />
+
+
+You can then paste the copied command or text into the terminal by **right-clicking** inside the Guacamole session.
+
+
 ### Mac users:
 
 From Host :	First copy the command/text, `Cmd + C`
