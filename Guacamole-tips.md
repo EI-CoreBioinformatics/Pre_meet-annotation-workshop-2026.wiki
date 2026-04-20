@@ -14,6 +14,15 @@ After clicking the icon, it will change to indicate the content has been copied:
 You can then paste the copied command or text into the terminal by **right-clicking** inside the Guacamole session.
 
 
+For example, try the command below:
+```console
+cd /home/train/Pre_meet && ll
+```
+
+
+***
+
+
 ### Mac users:
 
 From Host :	First copy the command/text, `Cmd + C`
@@ -24,28 +33,31 @@ Guacamole :	Close Clipboard, `Ctrl + Shift + Cmd`
 
 Guacamole :	`Right-click` to paste the command/text
 
+***
 
 ### Windows users:
 
 From Host :	First copy the command/text, `Ctrl + C`
 
-Guacamole :	Open Clipboard, `Ctrl + Shift + Alt` (you should see the copied content in the Clipboard. If not, please paste what you have copied inside the `Clipboard` area and copy again `Ctrl + C` from the `Clipboard` what you have just pasted)
+Guacamole :	Open Clipboard, `Ctrl + Shift + Alt` (you should see the copied content in the Clipboard. If not, please paste what you have copied inside the `Clipboard` area, `Ctrl + V` and copy again `Ctrl + C` from the `Clipboard` what you have just pasted)
 
 Guacamole :	Close Clipboard, `Ctrl + Shift + Alt`
 
 Guacamole :	`Right-click` to paste the command/text
 
+***
 
 ### Ubuntu users:
 
 From Host :	First copy the command/text, `Ctrl + C`
 
-Guacamole :	Open Clipboard, `Ctrl + Shift + Alt` (you should see the copied content in the Clipboard. If not, please paste what you have copied inside the `Clipboard` area, `Ctrl + V`)
+Guacamole :	Open Clipboard, `Ctrl + Shift + Alt` (you should see the copied content in the Clipboard. If not, please paste what you have copied inside the `Clipboard` area, `Ctrl + V` and copy again `Ctrl + C` from the `Clipboard` what you have just pasted)
 
 Guacamole :	Close Clipboard, `Ctrl + Shift + Alt`
 
 Guacamole :	`Right-click` OR `Ctrl + Shift + V` to paste the command/text
 
+***
 
 ## Steps to copy command/text **within** the Guacamole virtual machine browser
 
