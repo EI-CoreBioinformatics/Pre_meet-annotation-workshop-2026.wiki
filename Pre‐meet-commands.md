@@ -1,10 +1,11 @@
 
 ***
 
-:information_source: **Before you begin:**  
+## :information_source: **Before you begin:**  
 Please refer to the [Guacamole tips](https://github.com/EI-CoreBioinformatics/Pre_meet-annotation-workshop-2026/wiki/Guacamole-tips) wiki to familiarise yourself with copying and pasting.  
   
-:warning: **Note for Windows users:** Multi-line commands may not work correctly on Guacamole SSH terminal.  
+## :warning: **Note for Windows users:** 
+Multi-line commands may not work correctly on the Guacamole SSH terminal.  
 Please use the single-line commands provided under **"Windows users"** below.
 
 ***
