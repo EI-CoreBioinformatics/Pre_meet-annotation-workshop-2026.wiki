@@ -28,6 +28,11 @@ samtools index Hisat2/SRR5956444/Hisat2.bam
 )
 ```
 
+Windows users
+```console
+rm -rf Hisat2 Stringtie && mkdir -p Hisat2/SRR5956444 && hisat2 --max-intronlen 50000 --rna-strandness RF -p 2 -x "$genome_index" -1 Inputs/Reads/SRR5956444/*R1.*fastq.gz -2 Inputs/Reads/SRR5956444/*R2.*fastq.gz | samtools sort -@ 2 -o Hisat2/SRR5956444/Hisat2.bam && samtools index Hisat2/SRR5956444/Hisat2.bam
+```
+
 ### 2.2 Align all samples
 
 ```console
