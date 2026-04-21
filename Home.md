@@ -37,7 +37,8 @@ If you accidentally corrupt the current working directory, follow the instructio
 ## Troubleshooting
 
 ### :warning: **Note for Windows users:** 
-Multi-line commands may not work correctly on the Guacamole SSH terminal.  
-Please use the single-line commands provided under **"Windows users"** below.
+Copying multi-line commands from GitHub may introduce extra blank lines in Guacamole, which breaks commands using `\` line continuation.  
+Please use the **single-line commands** provided under **"Windows users"** sections.
+
 
 If something doesn’t work the first time, don’t worry. This is a common issue, and support will be provided during the workshop.
