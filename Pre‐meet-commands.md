@@ -58,6 +58,11 @@ done
 )
 ```
 
+Windows users:
+```console
+for folder in Inputs/Reads/SR*; do echo -e "\n\n## Running Hisat2 on sample ${folder} ..." && folder=$(basename $folder) && mkdir -p Hisat2/${folder} && hisat2 --max-intronlen 50000  --rna-strandness RF -p 2 -x $genome_index -1 Inputs/Reads/${folder}/*R1.*fastq.gz -2 Inputs/Reads/${folder}/*R2.*fastq.gz | samtools sort -@ 2 -o Hisat2/${folder}/Hisat2.bam && samtools index Hisat2/${folder}/Hisat2.bam; done
+```
+
 ## 3 Transcript assemblies
 
 ### 3.1 Assemble all samples using [Stringtie](http://www.ccb.jhu.edu/software/stringtie/index.shtml?t=manual)
