@@ -86,6 +86,11 @@ done
 )
 ```
 
+Windows users:
+```console
+for folder in Inputs/Reads/SRR*; do echo -ne "\n\n## Running stringtie on sample ${folder} ..." && folder=$(basename ${folder}) && mkdir -p Stringtie/${folder} && stringtie Hisat2/${folder}/Hisat2.bam -l ${folder}_STRG -o Stringtie/${folder}/${folder}.gtf > Stringtie/${folder}/stringtie.log 2>&1 && echo done; done
+```
+
 ## 4 Check assemblies for any differences
 
 ### 4.1 Check Stringtie samples
@@ -103,6 +108,11 @@ for sample in Inputs/Reads/SRR*; do
   echo "Done"
 done
 )
+```
+
+Windows users:
+```console
+for folder in Inputs/Reads/SRR*; do echo -ne "\n\n## Check stringtie output on sample ${folder} ... Mismatch = " && folder=$(basename ${folder}) && diff Example_output/Stringtie/${folder}/${folder}.gtf Stringtie/${folder}/${folder}.gtf | wc -l && echo done; done
 ```
 Expected output:
 ```text
