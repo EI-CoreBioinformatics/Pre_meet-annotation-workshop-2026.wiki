@@ -1,3 +1,14 @@
+
+***
+
+:information_source: **Before you begin:**  
+Please refer to the [Guacamole tips](https://github.com/EI-CoreBioinformatics/Pre_meet-annotation-workshop-2026/wiki/Guacamole-tips) wiki to familiarise yourself with copying and pasting.  
+  
+:warning: **Note for Windows users:** Multi-line commands may not work correctly on Guacamole SSH terminal.  
+Please use the single-line commands provided under **"Windows users"** below.
+
+***
+
 ## 1 Set the `genome index` environment variable
 
 ```console
@@ -28,7 +39,7 @@ samtools index Hisat2/SRR5956444/Hisat2.bam
 )
 ```
 
-Windows users
+:warning: Windows users:
 ```console
 rm -rf Hisat2 Stringtie && mkdir -p Hisat2/SRR5956444 && hisat2 --max-intronlen 50000 --rna-strandness RF -p 2 -x "$genome_index" -1 Inputs/Reads/SRR5956444/*R1.*fastq.gz -2 Inputs/Reads/SRR5956444/*R2.*fastq.gz | samtools sort -@ 2 -o Hisat2/SRR5956444/Hisat2.bam && samtools index Hisat2/SRR5956444/Hisat2.bam
 ```
@@ -58,7 +69,7 @@ done
 )
 ```
 
-Windows users:
+:warning: Windows users:
 ```console
 for folder in Inputs/Reads/SR*; do echo -e "\n\n## Running Hisat2 on sample ${folder} ..." && folder=$(basename $folder) && mkdir -p Hisat2/${folder} && hisat2 --max-intronlen 50000  --rna-strandness RF -p 2 -x $genome_index -1 Inputs/Reads/${folder}/*R1.*fastq.gz -2 Inputs/Reads/${folder}/*R2.*fastq.gz | samtools sort -@ 2 -o Hisat2/${folder}/Hisat2.bam && samtools index Hisat2/${folder}/Hisat2.bam; done
 ```
@@ -86,7 +97,7 @@ done
 )
 ```
 
-Windows users:
+:warning: Windows users:
 ```console
 for folder in Inputs/Reads/SRR*; do echo -ne "\n\n## Running stringtie on sample ${folder} ..." && folder=$(basename ${folder}) && mkdir -p Stringtie/${folder} && stringtie Hisat2/${folder}/Hisat2.bam -l ${folder}_STRG -o Stringtie/${folder}/${folder}.gtf > Stringtie/${folder}/stringtie.log 2>&1 && echo done; done
 ```
@@ -110,7 +121,7 @@ done
 )
 ```
 
-Windows users:
+:warning: Windows users:
 ```console
 for folder in Inputs/Reads/SRR*; do echo -ne "\n\n## Check stringtie output on sample ${folder} ... Mismatch = " && folder=$(basename ${folder}) && diff Example_output/Stringtie/${folder}/${folder}.gtf Stringtie/${folder}/${folder}.gtf | wc -l && echo done; done
 ```
