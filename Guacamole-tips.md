@@ -21,8 +21,8 @@ cd /home/train/Pre_meet && ll
 
 
 #### :warning: Note for Windows users:
-Multi-line commands may not work correctly on the Guacamole SSH terminal.  
-Please use the single-line commands provided under **"Windows users"** section.
+Copying multi-line commands from GitHub may introduce extra blank lines in Guacamole, which breaks commands using `\` line continuation.  
+Please use the **single-line commands** provided under **"Windows users"** sections.
 
 
 ***
